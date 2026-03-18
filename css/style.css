@@ -127,13 +127,13 @@ nav {
 }
 
 h1 {
-  font-size: clamp(3rem, 12vw, 8rem);
+  font-size: clamp(2rem, 7vw, 6.5rem);
   font-weight: 900;
-  line-height: 0.9;
+  line-height: 1;
   letter-spacing: -0.05em;
   margin: 0 0 40px 0;
   text-transform: uppercase;
-  word-wrap: break-word;
+  white-space: nowrap;
 }
 
 .subtitle {

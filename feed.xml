@@ -1,29 +1,29 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-  <title>IsmailAinte - Blog</title>
-  <link>https://IsmailAinte.com/blog.html</link>
+  <title>Omar Apdirizak - Blog</title>
+  <link>https://Omar Apdirizak.com/blog.html</link>
   <description>Innovator, Trier, and Open-Source Contributor</description>
   <language>en-us</language>
-  <atom:link href="https://IsmailAinte.com/feed.xml" rel="self" type="application/rss+xml" />
+  <atom:link href="https://Omar Apdirizak.com/feed.xml" rel="self" type="application/rss+xml" />
   <item>
     <title>Why I Love Using Go: Simplicity Meets Power</title>
-    <link>https://IsmailAinte.com/posts/go-simplicity.html</link>
-    <guid>https://IsmailAinte.com/posts/go-simplicity.html</guid>
+    <link>https://Omar Apdirizak.com/posts/go-simplicity.html</link>
+    <guid>https://Omar Apdirizak.com/posts/go-simplicity.html</guid>
     <pubDate>Thu, 05 Feb 2026 00:00:00 GMT</pubDate>
     <description>Exploring why Go is the perfect choice for building scalable, high-performance systems with minimal friction.</description>
   </item>
   <item>
     <title>Why I Am Using Rust: A Modern C++ Reborn</title>
-    <link>https://IsmailAinte.com/posts/rust-reborn.html</link>
-    <guid>https://IsmailAinte.com/posts/rust-reborn.html</guid>
+    <link>https://Omar Apdirizak.com/posts/rust-reborn.html</link>
+    <guid>https://Omar Apdirizak.com/posts/rust-reborn.html</guid>
     <pubDate>Sun, 01 Feb 2026 00:00:00 GMT</pubDate>
     <description>Exploring why Rust feels like the natural evolution of systems programming for building blockchains, compilers, and operating systems.</description>
   </item>
   <item>
     <title>Welcome to my Blog</title>
-    <link>https://IsmailAinte.com/posts/welcome.html</link>
-    <guid>https://IsmailAinte.com/posts/welcome.html</guid>
+    <link>https://Omar Apdirizak.com/posts/welcome.html</link>
+    <guid>https://Omar Apdirizak.com/posts/welcome.html</guid>
     <pubDate>Tue, 20 Jan 2026 00:00:00 GMT</pubDate>
     <description>The first post on my new minimalist blog.</description>
   </item>

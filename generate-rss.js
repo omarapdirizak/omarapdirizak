@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const SITE_URL = 'https://IsmailAinte.com';
+const SITE_URL = 'https://Omar Apdirizak.com';
 const POSTS_DIR = path.join(__dirname, 'posts');
 const FEED_PATH = path.join(__dirname, 'feed.xml');
 
@@ -38,7 +38,7 @@ function generateRSS() {
   const rssTemplate = `<?xml version="1.0" encoding="UTF-8" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-  <title>IsmailAinte - Blog</title>
+  <title>Omar Apdirizak - Blog</title>
   <link>${SITE_URL}/blog.html</link>
   <description>Innovator, Trier, and Open-Source Contributor</description>
   <language>en-us</language>

@@ -1,11 +1,11 @@
-(function() {
+(function () {
     // 1. Inject HTML (Terminal Overlay + Trigger Button + CRT Overlay)
     const terminalHTML = `
       <div id="crt-scanline" class="crt-overlay"></div>
       <div id="terminal-overlay" class="hidden" tabindex="0">
         <div class="terminal-output" id="terminal-output"></div>
         <div class="terminal-input-line hidden" id="terminal-input-row">
-            <span class="terminal-prompt" id="terminal-prompt-text">visitor@IsmailAinte:~$</span>
+            <span class="terminal-prompt" id="terminal-prompt-text">visitor@Omar Apdirizak:~$</span>
             <input type="text" id="terminal-input" autocomplete="off" spellcheck="false" />
         </div>
         <div class="terminal-hint">Press ESC or type 'exit' to close</div>
@@ -17,9 +17,9 @@
         <span id="hud-locale">LOCALE: EN_US</span>
       </div>
     `;
-    
+
     document.body.insertAdjacentHTML('beforeend', terminalHTML);
-    
+
     // 2. DOM Elements
     const overlay = document.getElementById('terminal-overlay');
     const input = document.getElementById('terminal-input');
@@ -27,14 +27,14 @@
     const promptRow = document.getElementById('terminal-input-row');
     const promptText = document.getElementById('terminal-prompt-text');
     const triggerBtn = document.getElementById('terminal-trigger-btn');
-    
+
     // 3. State & Persistence
     let history = JSON.parse(localStorage.getItem('terminal_history') || '[]');
     let historyIndex = history.length;
     let userName = localStorage.getItem('terminal_user_name') || 'visitor';
     let currentTheme = localStorage.getItem('terminal_theme') || 'classic';
     let hasBooted = false;
-    
+
     const themes = {
         classic: '#33ff00',
         amber: '#ffb000',
@@ -83,14 +83,14 @@
             const currentParts = currentPath.split('/').filter(p => p);
             parts = [...currentParts, ...parts];
         }
-        
+
         // Handle .. and .
         const resolvedParts = [];
         for (const part of parts) {
             if (part === '..') resolvedParts.pop();
             else if (part !== '.') resolvedParts.push(part);
         }
-        
+
         let current = fs;
         for (const part of resolvedParts) {
             if (current.children && current.children[part]) {
@@ -111,7 +111,7 @@
         return false;
     }
     applyTheme(currentTheme);
-    
+
     // 3.3 Audio Framework (Progammatic Clicks)
     const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
     function playClick() {
@@ -130,7 +130,7 @@
 
     function updatePrompt() {
         const shortPath = currentPath === '/home/' + userName ? '~' : currentPath;
-        promptText.textContent = `${userName}@IsmailAinte:${shortPath}$`;
+        promptText.textContent = `${userName}@Omar Apdirizak:${shortPath}$`;
         const hudLocale = document.getElementById('hud-locale');
         if (hudLocale) {
             const currentLang = document.documentElement.lang.toUpperCase();
@@ -149,17 +149,17 @@
         cpu.textContent = `CPU: ${barStr} ${load}%`;
     }
     setInterval(updateHUDStats, 3000);
-    
+
     // 4. Boot Sequence
     async function runBootSequence() {
         hasBooted = true;
         promptRow.classList.add('hidden');
         output.innerHTML = '';
-        
+
         const bootLines = [
             "nabadOS(tm) Kernel Version 2.4.0-release",
             "Checking memory... 32768MB OK",
-            "Initializing IsmailAinte-core modules...",
+            "Initializing Omar Apdirizak-core modules...",
             "Loading drivers: Soplang-VM, nabad-FS, grid-NET",
             "Mounting /dev/sda1 on / (nabadfs, read-only)",
             "System check complete. No errors found.",
@@ -174,7 +174,7 @@
             printOutput(line);
             overlay.scrollTop = overlay.scrollHeight;
         }
-        
+
         promptRow.classList.remove('hidden');
         input.focus();
     }
@@ -191,7 +191,7 @@
             toggleTerminal();
         }
     });
-    
+
     function toggleTerminal() {
         overlay.classList.toggle('hidden');
         if (!overlay.classList.contains('hidden')) {
@@ -210,7 +210,7 @@
     overlay.addEventListener('click', () => {
         input.focus();
     });
-    
+
     // 6. Command Logic
     input.addEventListener('keydown', (e) => {
         playClick();
@@ -227,7 +227,7 @@
             input.value = '';
             overlay.scrollTop = overlay.scrollHeight;
         }
-        
+
         if (e.key === 'ArrowUp') {
             if (historyIndex > 0) {
                 historyIndex--;
@@ -235,7 +235,7 @@
             }
             e.preventDefault();
         }
-        
+
         if (e.key === 'ArrowDown') {
             if (historyIndex < history.length - 1) {
                 historyIndex++;
@@ -252,7 +252,7 @@
             const val = input.value.toLowerCase();
             const cmdList = Object.keys(commands);
             const matches = cmdList.filter(c => c.startsWith(val));
-            
+
             if (matches.length === 1) {
                 input.value = matches[0];
             } else if (matches.length > 1) {
@@ -264,16 +264,16 @@
 
     function printCommand(cmd) {
         const shortPath = currentPath === '/home/' + userName ? '~' : currentPath;
-        output.innerHTML += `<div><span class="terminal-prompt">${userName}@IsmailAinte:${shortPath}$</span> ${escapeHtml(cmd)}</div>`;
+        output.innerHTML += `<div><span class="terminal-prompt">${userName}@Omar Apdirizak:${shortPath}$</span> ${escapeHtml(cmd)}</div>`;
     }
-    
+
     function printOutput(text, isHTML = false) {
         const div = document.createElement('div');
         if (isHTML) div.innerHTML = text;
         else div.textContent = text;
         output.appendChild(div);
     }
-    
+
     function escapeHtml(text) {
         return text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#039;");
     }
@@ -391,7 +391,7 @@
   | | | | (_| || |_) | (_| || (_| | | |_| | ___) |
   |_| |_|\\__,_||_.__/ \\__,_| \\__,_|  \\___/ |____/
             `;
-            
+
             const getOS = () => {
                 const ua = window.navigator.userAgent;
                 if (ua.indexOf("Win") != -1) return "Windows";
@@ -413,7 +413,7 @@
 
             const stats = `
   OS: ${getOS()} (Guest)
-  Host: IsmailAinte.com
+  Host: Omar Apdirizak.com
   Browser: ${getBrowser()}
   Resolution: ${window.screen.width}x${window.screen.height}
   Uptime: ${Math.floor(performance.now() / 1000)}s
@@ -446,7 +446,7 @@
                 { cmd: "scan", delay: 3000 },
                 { cmd: "scanline", delay: 1000 }
             ];
-            
+
             for (const step of sequence) {
                 await new Promise(r => setTimeout(r, 1000));
                 printCommand(step.cmd);
@@ -459,7 +459,7 @@
         cat: (args) => {
             let inputPath = args[0] || "";
             if (!inputPath) return printOutput("Usage: cat [filename]");
-            
+
             const target = getDirAndName(inputPath);
             if (target && target.type === 'file') {
                 if (target.content !== undefined) {
@@ -469,7 +469,7 @@
                     handleSiteFile(inputPath);
                 }
             } else if (inputPath.toLowerCase().includes("encrypted.bin") || inputPath.toLowerCase() === "encrypted") {
-                 startHacking();
+                startHacking();
             } else if (target && target.type === 'dir') {
                 printOutput(`cat: ${inputPath}: Is a directory`);
             } else {
@@ -509,13 +509,13 @@
             }
         },
         sudo: () => {
-             printOutput(`${userName} is not in the sudoers file. This incident will be reported.`);
+            printOutput(`${userName} is not in the sudoers file. This incident will be reported.`);
         },
         setname: (args) => {
             const newName = args[0];
             if (!newName) return printOutput("Usage: setname [name]");
             if (newName.length > 20) return printOutput("Error: Name too long");
-            
+
             userName = newName;
             localStorage.setItem('terminal_user_name', userName);
             updatePrompt();
@@ -527,7 +527,7 @@
                 const available = Object.keys(themes).join(', ');
                 return printOutput(`Current theme: ${currentTheme}\nAvailable themes: ${available}\nUsage: theme [name]`);
             }
-            
+
             if (applyTheme(newTheme)) {
                 currentTheme = newTheme;
                 printOutput(`Success: Theme changed to '${newTheme}'`);
@@ -553,7 +553,7 @@
         overlay.classList.add('hacking-alert');
         printOutput("[ALRT] UNAUTHORIZED DATA ACCESS DETECTED", false);
         await new Promise(r => setTimeout(r, 600));
-        
+
         const chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789@#$%^&*()_+";
         const lines = 8;
         for (let i = 0; i < lines; i++) {
@@ -567,7 +567,7 @@
         overlay.classList.remove('hacking-alert');
         printOutput("BYPASSING ENCRYPTION LAYER... [OK]", false);
         await new Promise(r => setTimeout(r, 400));
-        
+
         // Progress Bar
         const barLength = 20;
         const progressDiv = document.createElement('div');
@@ -582,15 +582,15 @@
 
         await new Promise(r => setTimeout(r, 500));
         printOutput("\nACCESS GRANTED.\n", false);
-        
-        const vision = "--- VISION 2027 ---\n'Technology is a tool for liberation. Soplang will bridge the gap between low-level engineering and the Somali people.'\n- IsmailAinte";
-        
+
+        const vision = "--- VISION 2027 ---\n'Technology is a tool for liberation. Soplang will bridge the gap between low-level engineering and the Somali people.'\n- Omar Apdirizak";
+
         // Typewriter reveal
         const visionDiv = document.createElement('div');
         visionDiv.style.color = "var(--accent, #33ff00)";
         visionDiv.style.textShadow = "0 0 10px var(--accent, #33ff00)";
         output.appendChild(visionDiv);
-        
+
         for (let i = 0; i < vision.length; i++) {
             visionDiv.textContent += vision[i];
             if (vision[i] === "\n") overlay.scrollTop = overlay.scrollHeight;
@@ -609,12 +609,12 @@
             'go': 'posts/go-simplicity.html',
             'rust': 'posts/rust-reborn.html'
         };
-        
+
         let prefix = window.location.pathname.includes('/posts/') ? '../' : '';
         if (mapping[file]) {
             let target = mapping[file];
             if (prefix && target.startsWith('posts/')) {
-                 target = target.replace('posts/', '');
+                target = target.replace('posts/', '');
             }
             printOutput(`Navigating to ${file}...`);
             setTimeout(() => {
@@ -629,7 +629,7 @@
         const parts = inputStr.split(' ');
         const cmd = parts[0].toLowerCase();
         const args = parts.slice(1);
-        
+
         if (commands[cmd]) {
             commands[cmd](args);
         } else {

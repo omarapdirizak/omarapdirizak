@@ -2,17 +2,17 @@
   "redirects": [
     {
       "source": "/milicsi",
-      "destination": "https://milicsi.IsmailAinte.com/",
+      "destination": "https://milicsi.Omar Apdirizak.com/",
       "permanent": true
     },
     {
       "source": "/milicsi/",
-      "destination": "https://milicsi.IsmailAinte.com/",
+      "destination": "https://milicsi.Omar Apdirizak.com/",
       "permanent": true
     },
     {
       "source": "/milicsi/:path*",
-      "destination": "https://milicsi.IsmailAinte.com/:path",
+      "destination": "https://milicsi.Omar Apdirizak.com/:path",
       "permanent": true
     }
   ]

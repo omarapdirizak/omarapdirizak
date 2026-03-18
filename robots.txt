@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Sitemap
-Sitemap: https://IsmailAinte.com/sitemap.xml
+Sitemap: https://Omar Apdirizak.com/sitemap.xml

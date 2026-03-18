@@ -1,6 +1,6 @@
 # nabadOS System Manual
 
-Welcome to the **IsmailAinte.com** engineering environment. This document explains the features and commands available on this terminal-driven platform.
+Welcome to the **Omar Apdirizak.com** engineering environment. This document explains the features and commands available on this terminal-driven platform.
 
 ## 📟 The Terminal (nabad-sh)
 The terminal is your primary interface for deep interaction with the site.
