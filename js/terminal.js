@@ -5,7 +5,7 @@
       <div id="terminal-overlay" class="hidden" tabindex="0">
         <div class="terminal-output" id="terminal-output"></div>
         <div class="terminal-input-line hidden" id="terminal-input-row">
-            <span class="terminal-prompt" id="terminal-prompt-text">visitor@sharafdin:~$</span>
+            <span class="terminal-prompt" id="terminal-prompt-text">visitor@IsmailAinte:~$</span>
             <input type="text" id="terminal-input" autocomplete="off" spellcheck="false" />
         </div>
         <div class="terminal-hint">Press ESC or type 'exit' to close</div>
@@ -130,7 +130,7 @@
 
     function updatePrompt() {
         const shortPath = currentPath === '/home/' + userName ? '~' : currentPath;
-        promptText.textContent = `${userName}@sharafdin:${shortPath}$`;
+        promptText.textContent = `${userName}@IsmailAinte:${shortPath}$`;
         const hudLocale = document.getElementById('hud-locale');
         if (hudLocale) {
             const currentLang = document.documentElement.lang.toUpperCase();
@@ -159,7 +159,7 @@
         const bootLines = [
             "nabadOS(tm) Kernel Version 2.4.0-release",
             "Checking memory... 32768MB OK",
-            "Initializing sharafdin-core modules...",
+            "Initializing IsmailAinte-core modules...",
             "Loading drivers: Soplang-VM, nabad-FS, grid-NET",
             "Mounting /dev/sda1 on / (nabadfs, read-only)",
             "System check complete. No errors found.",
@@ -264,7 +264,7 @@
 
     function printCommand(cmd) {
         const shortPath = currentPath === '/home/' + userName ? '~' : currentPath;
-        output.innerHTML += `<div><span class="terminal-prompt">${userName}@sharafdin:${shortPath}$</span> ${escapeHtml(cmd)}</div>`;
+        output.innerHTML += `<div><span class="terminal-prompt">${userName}@IsmailAinte:${shortPath}$</span> ${escapeHtml(cmd)}</div>`;
     }
     
     function printOutput(text, isHTML = false) {
@@ -413,7 +413,7 @@
 
             const stats = `
   OS: ${getOS()} (Guest)
-  Host: sharafdin.com
+  Host: IsmailAinte.com
   Browser: ${getBrowser()}
   Resolution: ${window.screen.width}x${window.screen.height}
   Uptime: ${Math.floor(performance.now() / 1000)}s
@@ -583,7 +583,7 @@
         await new Promise(r => setTimeout(r, 500));
         printOutput("\nACCESS GRANTED.\n", false);
         
-        const vision = "--- VISION 2027 ---\n'Technology is a tool for liberation. Soplang will bridge the gap between low-level engineering and the Somali people.'\n- Sharafdin";
+        const vision = "--- VISION 2027 ---\n'Technology is a tool for liberation. Soplang will bridge the gap between low-level engineering and the Somali people.'\n- IsmailAinte";
         
         // Typewriter reveal
         const visionDiv = document.createElement('div');

@@ -10,8 +10,8 @@ Greetings! I'm a self-taught developer and open-source creator. All my work is p
 - Fun fact: I once hacked my own computer to test its security and ended up locking myself out for a while!
 - I use Arch btw. You know, when you hate yourself just enough, you move to Linux and… ah, forget it.
 
-- **Explore my world:** [Sharafdin Yusuf](https://sharafdin.com)
-- **My Thoughts (Soomaali):** [Milicsi](https://milicsi.sharafdin.com)
+- **Explore my world:** [IsmailAinte](https://IsmailAinte.com)
+- **My Thoughts (Soomaali):** [Milicsi](https://milicsi.IsmailAinte.com)
 
 #### Tech Preferences
 
@@ -25,7 +25,7 @@ Greetings! I'm a self-taught developer and open-source creator. All my work is p
 
 #### Contact
 
-You can find me on Twitter/X [@isasharafdin](https://twitter.com/isasharafdin) — ask me about **Soplang**, my projects, open source, anything!
+You can find me on Twitter/X [@isaIsmailAinte](https://twitter.com/isaIsmailAinte) — ask me about **Soplang**, my projects, open source, anything!
 
 **Warm regards,**  
-**Sharafdin Yusuf**
+**IsmailAinte**

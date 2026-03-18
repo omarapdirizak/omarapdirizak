@@ -2,17 +2,17 @@
   "redirects": [
     {
       "source": "/milicsi",
-      "destination": "https://milicsi.sharafdin.com/",
+      "destination": "https://milicsi.IsmailAinte.com/",
       "permanent": true
     },
     {
       "source": "/milicsi/",
-      "destination": "https://milicsi.sharafdin.com/",
+      "destination": "https://milicsi.IsmailAinte.com/",
       "permanent": true
     },
     {
       "source": "/milicsi/:path*",
-      "destination": "https://milicsi.sharafdin.com/:path",
+      "destination": "https://milicsi.IsmailAinte.com/:path",
       "permanent": true
     }
   ]

@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Sitemap
-Sitemap: https://sharafdin.com/sitemap.xml
+Sitemap: https://IsmailAinte.com/sitemap.xml

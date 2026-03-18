@@ -74,6 +74,6 @@ Then visit `http://localhost:8000` (or the port shown).
 
 Milicsi is a personal philosophy journal published entirely in Somali, focusing on making philosophical concepts accessible to Somali-speaking audiences. Topics include ethics (akhlaaq), wisdom (xikmad), and reflections on meaningful living.
 
-**Domain:** https://milicsi.sharafdin.com  
+**Domain:** https://milicsi.IsmailAinte.com  
 **Language:** Somali (so)  
-**Author:** Sharafdin Yusuf
+**Author:** IsmailAinte
